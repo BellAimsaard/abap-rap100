@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZRAP100_C_TRAVELTP_999'
+@MappingRole: true
+define role ZRAP100_C_TRAVELTP_999 {
+  grant select on ZRAP100_C_TRAVELTP_999
+  where INHERITING CONDITIONS FROM ENTITY ZRAP100_R_TRAVELTP_999 REPLACING { ROOT WITH _BaseEntity };
+}
